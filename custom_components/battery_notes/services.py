@@ -15,6 +15,7 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import device_registry as dr, entity_registry as er
 from homeassistant.util import dt as dt_util
 
+from .common import validate_is_float
 from .const import (
     ATTR_BATTERY_LAST_REPLACED,
     ATTR_BATTERY_LAST_REPLACED_DAYS,
@@ -41,7 +42,6 @@ from .const import (
     SERVICE_DATA_DAYS_LAST_REPORTED,
     SERVICE_DATA_RAISE_EVENTS,
 )
-from .common import validate_is_float
 from .coordinator import BatteryNotesConfigEntry
 
 _LOGGER = logging.getLogger(__name__)
